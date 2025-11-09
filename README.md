@@ -259,12 +259,6 @@ Version	Date	Highlights
 
 
 🧑‍💻 Author
-
 William M. Barksdale
-
-Retired U.S. Navy Commander • Software \& Electronics Engineer
-
-📍 Panama City, FL
-
 GitHub: @William-Barksdale
 
