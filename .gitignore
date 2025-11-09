@@ -1,0 +1,56 @@
+# ======================================================
+# ESP8266 WiFi Light Controller – .gitignore
+# Keeps repo clean of build, cache, and local scripts
+# ======================================================
+
+# Compiled object files
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+
+# Temporary or backup files
+*.bak
+*.tmp
+*.log
+*.dmp
+*.DS_Store
+Thumbs.db
+
+# Arduino / PlatformIO build output
+.build/
+build/
+.cache/
+.pio/
+.pioenvs/
+pioenvs/
+cmake-build*/
+*.ino.cpp
+
+# Visual Studio / VSCode
+.vscode/
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Python cache (if any scripts)
+__pycache__/
+*.pyc
+
+# Local configuration
+*.env
+*.ini
+*.cfg
+
+# Upload helper script (excluded intentionally)
+upload_project.ps1
+
+# System folders
+.DS_Store
+ehthumbs.db
+desktop.ini
